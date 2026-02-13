@@ -1,0 +1,9 @@
+We are hiring a Machine Learning Engineer.
+
+Requirements:
+- Strong experience with Python and SQL
+- Hands-on experience in Machine Learning and NLP
+- Experience using PyTorch or TensorFlow
+- Ability to work with data pipelines and large datasets
+- Familiarity with Docker for model deployment
+- Hands of experience in Java and AWS cloud

@@ -1,0 +1,5 @@
+Developed machine learning models using Python and PyTorch for predictive analytics tasks.
+Built NLP applications for text classification and semantic search using transformer-based embeddings.
+Worked extensively with SQL to perform data analysis and feature extraction.
+Designed and maintained data pipelines to support model training and evaluation workflows.
+Collaborated with cross-functional teams to deploy machine learning solutions in production environments.
